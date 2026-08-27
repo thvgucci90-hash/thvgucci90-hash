@@ -109,7 +109,7 @@ Small projects and exercises created while developing my programming and problem
 
 **LinkedIn:** [www.linkedin.com/in/anny-karoline-187781430]
 
-**GitHub:** [Your GitHub]
+**GitHub:** [https://github.com/thvgucci90-hash]
 
 
 <!--
